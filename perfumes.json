@@ -1,0 +1,21 @@
+[
+  {
+    "id": "nryv-nocturne",
+    "name": "Nocturne Oud",
+    "concentration": "Eau de Parfum",
+    "description": "A deep, resinous evening scent built around smoked woods and dark vanilla.",
+    "accords": [
+      { "name": "Woody", "strength": 95, "color": "#5C4033" },
+      { "name": "Amber", "strength": 80, "color": "#B87333" },
+      { "name": "Warm Spicy", "strength": 65, "color": "#8B4513" }
+    ],
+    "notes": {
+      "top": ["Bergamot", "Black Pepper"],
+      "heart": ["Oud", "Saffron", "Leather"],
+      "base": ["Amber", "Sandalwood", "Dark Vanilla"]
+    },
+    "longevity": "8–10 Hours",
+    "sillage": "Strong",
+    "bestFor": "Evening / Cool"
+  }
+]
